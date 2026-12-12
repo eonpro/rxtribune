@@ -1,0 +1,97 @@
+/* RXTribune. One look: warm grounds, light type, two voices in every headline. */
+:root {
+  --bone: #EDE6DA; --paper: #F7F2EA; --ink: #1D1915; --muted: #6B5F50; --line: rgba(29, 25, 21, 0.16);
+  --brick: #8E3D30;
+  --display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --body: 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --measure: 41rem; --gutter: clamp(20px, 5vw, 56px);
+  color-scheme: light;
+}
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--bone); color: var(--ink); font-family: var(--body); font-weight: 400; font-size: 1.0625rem; line-height: 1.55; -webkit-font-smoothing: antialiased }
+a { color: inherit }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
+
+/* grounds */
+.g-bone { --bg: #F7F2EA; --fg: #1D1915; --mut: #807362 }
+.g-sand { --bg: #D8BFA0; --fg: #1D1915; --mut: #735C42 }
+.g-brick { --bg: #8E3D30; --fg: #FBF6EE; --mut: #E6BFB4 }
+.g-espresso { --bg: #2A201A; --fg: #F3ECE0; --mut: #A8947F }
+.block { background: var(--bg); color: var(--fg) }
+.mut { color: var(--mut) }
+
+/* header and footer */
+.site-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 18px var(--gutter) }
+.wm { display: inline-flex; align-items: center; color: var(--fg); text-decoration: none; line-height: 0 }
+.wm svg { height: 1.9rem; width: auto; display: block }
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 0.9375rem }
+.nav a { text-decoration: none; padding: 10px 0 }
+.nav a:hover { text-decoration: underline; text-underline-offset: 5px }
+.nav a.btn { padding: 0 20px }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 2px solid currentColor; font: inherit; font-weight: 500; font-size: 0.9375rem; text-decoration: none; background: transparent; color: inherit; cursor: pointer }
+.btn:hover { background: var(--ink); color: var(--bone); border-color: var(--ink); text-decoration: none }
+.site-foot { padding: 40px var(--gutter) 56px; display: flex; flex-wrap: wrap; gap: 20px 56px; justify-content: space-between; font-size: 0.875rem; color: var(--muted); border-top: 1px solid var(--line) }
+.site-foot p { margin: 0; max-width: 36rem }
+.site-foot nav { display: flex; flex-wrap: wrap; gap: 6px 20px }
+
+/* shared bits */
+.pill { align-self: flex-start; display: inline-block; border: 2px solid currentColor; border-radius: 999px; padding: 5px 16px; font-size: 0.875rem; line-height: 1.25; text-decoration: none }
+.meta { font-size: 0.875rem; color: var(--mut) }
+.more { align-self: flex-start; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; font-weight: 500; min-height: 48px }
+.more:hover span:first-child { text-decoration: underline; text-underline-offset: 5px }
+.arrow { flex: none; width: 48px; height: 48px; border: 2px solid currentColor; border-radius: 50%; display: grid; place-items: center }
+
+/* home */
+.lead { padding: clamp(40px, 7vw, 104px) var(--gutter); display: flex; flex-direction: column; gap: clamp(20px, 3vw, 32px) }
+.lead h1 { margin: 0; font-weight: 300; font-size: clamp(2.25rem, 6.4vw, 5.5rem); line-height: 1.03; letter-spacing: -0.034em; max-width: 19ch; text-wrap: balance }
+.lead h1 a { text-decoration: none }
+.dek { margin: 0; font-size: clamp(1.0625rem, 1.7vw, 1.375rem); line-height: 1.4; max-width: 40rem; opacity: 0.88 }
+.section { padding: clamp(32px, 5vw, 64px) var(--gutter) }
+.section > h2 { margin: 0 0 24px; font-weight: 300; font-size: clamp(1.5rem, 2.8vw, 2.25rem); line-height: 1.1; letter-spacing: -0.028em }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px }
+.card { display: flex; flex-direction: column; justify-content: space-between; gap: 48px; min-height: 340px; padding: 24px; text-decoration: none; min-width: 0 }
+.card.g-bone { outline: 1px solid var(--line); outline-offset: -1px }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 0.8125rem }
+.card h3 { margin: 0; font-weight: 300; font-size: 1.625rem; line-height: 1.1; letter-spacing: -0.026em; overflow-wrap: anywhere }
+.card:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px }
+.topics { display: flex; flex-wrap: wrap; gap: 10px }
+
+/* article */
+.art-head { padding: clamp(36px, 6vw, 88px) var(--gutter) clamp(32px, 5vw, 64px); display: flex; flex-direction: column; gap: 24px }
+.art-head h1 { margin: 0; font-weight: 300; font-size: clamp(2rem, 5.4vw, 4.5rem); line-height: 1.04; letter-spacing: -0.032em; max-width: 21ch; text-wrap: balance }
+.prose { max-width: calc(var(--measure) + 2 * var(--gutter)); margin: 0 auto; padding: clamp(32px, 5vw, 56px) var(--gutter) 8px; font-size: 1.1875rem; line-height: 1.62 }
+.prose h2 { font-weight: 500; font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; margin: 2.2em 0 0.6em }
+.prose p { margin: 0 0 1.15em }
+.prose a { color: var(--brick); text-underline-offset: 3px }
+.prose ul, .prose ol { margin: 0 0 1.15em; padding-left: 1.25em }
+.prose li { margin: 0.4em 0 }
+.prose blockquote { margin: 1.6em 0; font-weight: 300; font-size: 1.5rem; line-height: 1.3; letter-spacing: -0.02em; color: var(--brick) }
+.prose blockquote p { margin: 0 }
+.table-wrap { overflow-x: auto; margin: 0 0 1.4em }
+.prose table { border-collapse: collapse; width: 100%; font-size: 1.0625rem; font-variant-numeric: tabular-nums }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; border-top: 1px solid var(--line) }
+.prose th:last-child, .prose td:last-child { padding-right: 0 }
+.prose th { font-weight: 500; font-size: 0.875rem; color: var(--muted); border-top: 0 }
+.sources, .note { max-width: calc(var(--measure) + 2 * var(--gutter)); margin: 0 auto; padding: 24px var(--gutter) 0 }
+.sources h2 { font-size: 0.875rem; font-weight: 500; color: var(--muted); margin: 0 0 12px; padding-top: 24px; border-top: 1px solid var(--line) }
+.sources ol { margin: 0; padding-left: 1.25em; font-size: 0.9375rem; display: flex; flex-direction: column; gap: 6px }
+.sources a { color: var(--brick); overflow-wrap: anywhere }
+.note { font-size: 0.875rem; color: var(--muted); padding-bottom: 56px }
+
+/* subscribe */
+.sub { padding: clamp(40px, 6vw, 88px) var(--gutter); display: flex; flex-direction: column; gap: 24px }
+.sub h2 { margin: 0; font-weight: 300; font-size: clamp(1.75rem, 4.2vw, 3.5rem); line-height: 1.05; letter-spacing: -0.03em; max-width: 20ch; text-wrap: balance }
+.sub form { display: flex; flex-wrap: wrap; gap: 12px; max-width: 36rem }
+.sub label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.sub input[type="email"] { flex: 1 1 240px; min-width: 0; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 2px solid var(--fg); background: transparent; color: var(--fg); font: inherit; font-size: 1rem }
+.sub input::placeholder { color: var(--mut); opacity: 1 }
+.sub button { min-height: 52px; padding: 0 28px; border-radius: 999px; border: 2px solid var(--fg); background: var(--fg); color: var(--bg); font: inherit; font-weight: 500; cursor: pointer }
+.sub .soon { margin: 0; font-size: 1.125rem; line-height: 1.45; max-width: 36rem }
+.sub .soon a { text-underline-offset: 4px }
+
+/* plain pages */
+.page-head { padding: clamp(36px, 6vw, 80px) var(--gutter) 0 }
+.page-head h1 { margin: 0; font-weight: 300; font-size: clamp(2rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -0.032em; max-width: 20ch; text-wrap: balance }
+
+@media (prefers-reduced-motion: no-preference) { .card, .btn { transition: background-color 0.15s, color 0.15s } }
