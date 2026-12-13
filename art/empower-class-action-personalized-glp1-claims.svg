@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Illustration">
+<rect width="1600" height="900" fill="#8E3D30"/>
+<g opacity=".9"><path d="M60 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M125 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M190 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M255 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M320 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M385 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M450 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M515 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/><path d="M580 900 l-260 -900" stroke="#9D493B" stroke-width="23.636363636363637"/></g><circle cx="1060" cy="450" r="372" fill="#9D493B"/><g transform="translate(330 560) scale(0.5) rotate(3)" opacity=".9"><g transform="rotate(-12)">
+    <g transform="rotate(14 -120 60)"><rect x="-150" y="44" width="62" height="170" rx="16" fill="#D8BFA0" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <path d="M-196 -52 L130 -214 V214 L-196 52 Z" fill="#FBF7F0" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="-262" y="-62" width="74" height="124" rx="18" fill="#2A201A" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M130 -214 V214" stroke="#2A201A" stroke-width="34" stroke-linecap="round"/>
+    <path d="M196 -84 A120 120 0 0 1 196 84 M244 -150 A200 200 0 0 1 244 150" fill="none" stroke="#2A201A" stroke-width="16" stroke-linecap="round"/>
+  </g></g><g transform="translate(1060 450) scale(1.22) rotate(-3)" >
+    <rect x="-250" y="208" width="330" height="56" rx="14" fill="#FBF7F0" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="-200" y="166" width="230" height="44" rx="10" fill="#D8BFA0" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+    <g transform="rotate(38 20 -40)">
+      <rect x="-2" y="-90" width="44" height="356" rx="18" fill="#D8BFA0" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-160" y="-222" width="360" height="140" rx="18" fill="#2A201A" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-160" y="-222" width="64" height="140" rx="14" fill="#FBF7F0" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="136" y="-222" width="64" height="140" rx="14" fill="#FBF7F0" stroke="#2A201A" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+    </g></g>
+</svg>
