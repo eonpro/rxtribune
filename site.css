@@ -125,6 +125,10 @@ a.kick:hover { text-decoration: underline }
 .subform button { min-height: 46px; padding: 0 20px; border: 0; border-radius: 4px; background: var(--brick); color: #fff; font: inherit; font-weight: 500; cursor: pointer }
 .subform button:hover { background: var(--brick-d) }
 .subform button:disabled { opacity: .6; cursor: default }
+.sub-rc { display: flex; justify-content: center; margin: 12px 0 0; min-height: 78px }
+.sub-rc[hidden] { display: none }
+.box .sub-rc { justify-content: flex-start }
+.sub-ok .sub-rc { display: none }
 .sub-note { font-size: .8125rem !important; line-height: 1.4; color: var(--muted); margin: 10px 0 0 !important }
 .sub-msg { font-size: .9375rem !important; font-weight: 500; line-height: 1.4; color: var(--brick); margin: 10px 0 0 !important }
 .sub-ok .sub-row, .sub-ok .sub-note { display: none }
