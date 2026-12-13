@@ -117,9 +117,23 @@ a.kick:hover { text-decoration: underline }
 .subband h2 { font-weight: 300; font-size: clamp(1.75rem, 4.2vw, 3rem); line-height: 1.05; letter-spacing: -.03em; margin: 0 0 12px }
 .subband p { font-size: 1.0625rem; line-height: 1.5; margin: 0 auto 14px; max-width: 34rem }
 .soon { font-weight: 500; font-size: .9375rem !important; line-height: 1.4; color: var(--brick) }
-.subform { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap }
-.subform input { min-height: 44px; min-width: min(300px, 100%); padding: 0 12px; border: 1px solid var(--espresso); border-radius: 4px; font: inherit; background: #fff }
-.subform button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 4px; background: var(--brick); color: #fff; font: inherit; font-weight: 500; cursor: pointer }
+.nb { white-space: nowrap }
+.subform { margin: 0 }
+.subform[hidden], .soon[hidden] { display: none !important }
+.sub-row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap }
+.subform input[type="email"] { flex: 1 1 220px; max-width: 340px; min-width: 0; min-height: 46px; padding: 0 14px; border: 1px solid var(--espresso); border-radius: 4px; font: inherit; background: #fff; color: var(--ink) }
+.subform button { min-height: 46px; padding: 0 20px; border: 0; border-radius: 4px; background: var(--brick); color: #fff; font: inherit; font-weight: 500; cursor: pointer }
+.subform button:hover { background: var(--brick-d) }
+.subform button:disabled { opacity: .6; cursor: default }
+.sub-note { font-size: .8125rem !important; line-height: 1.4; color: var(--muted); margin: 10px 0 0 !important }
+.sub-msg { font-size: .9375rem !important; font-weight: 500; line-height: 1.4; color: var(--brick); margin: 10px 0 0 !important }
+.sub-ok .sub-row, .sub-ok .sub-note { display: none }
+.sub-ok .sub-msg { font-size: 1.0625rem !important; color: var(--ink) }
+.subband .sub-note, .subband .sub-msg { margin: 10px auto 0 !important }
+.box .sub-row { justify-content: flex-start }
+.box .subform input[type="email"] { max-width: none }
+.box-dark .sub-note { color: #C9B8A3 }
+.box-dark .sub-msg, .box-dark .sub-ok .sub-msg { color: #F3ECE0 }
 
 /* section pages, archive, search */
 .page { padding-top: 28px }
@@ -151,8 +165,13 @@ a.kick:hover { text-decoration: underline }
 .byline a { color: var(--ink); font-weight: 500 }
 .share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 0; font-weight: 500; font-size: .8125rem; line-height: 1 }
 .share span { color: var(--muted); letter-spacing: .1em; text-transform: uppercase; font-size: .75rem; margin-right: 4px }
-.share a { border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; text-decoration: none }
-.share a:hover { border-color: var(--espresso); background: var(--bone) }
+.share a, .share button { border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; text-decoration: none; font: inherit; color: inherit; background: none; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; -webkit-appearance: none; appearance: none }
+.share a:hover, .share button:hover { border-color: var(--espresso); background: var(--bone) }
+.share [hidden] { display: none }
+.share .share-native { background: var(--espresso); border-color: var(--espresso); color: var(--paper); padding: 9px 16px }
+.share a, .share button { -webkit-tap-highlight-color: transparent }
+.share .share-native:hover { background: var(--ink); border-color: var(--ink) }
+.share.has-native > span, .share.has-native a[data-net="linkedin"], .share.has-native a[data-net="facebook"] { display: none }
 .story-fig { max-width: 900px; margin: 26px auto 28px }
 .story-fig img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--bone) }
 .story-fig figcaption { font-size: .8125rem; line-height: 1.4; color: var(--muted); padding-top: 8px }
