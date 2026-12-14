@@ -6,16 +6,18 @@ RXTribune is a news site about U.S. compounding pharmacy. Every story lists the 
 
 ## Sections
 
+- [Inspections](https://rxtribune.com/topics/inspections): Inspection findings and practical tips: Form 483 observations, recalls and cleanroom lessons for 503A pharmacies.
 - [Peptides](https://rxtribune.com/topics/peptides): Peptide compounding news: the HHS peptide policy, the 503A bulks list and what pharmacies can and cannot compound.
 - [GLP-1s](https://rxtribune.com/topics/glp1): Compounded GLP-1 news: semaglutide, tirzepatide and retatrutide enforcement, marketing claims and state action.
 - [States](https://rxtribune.com/topics/states): State boards of pharmacy and state law: new rules, licenses and enforcement for compounders.
 - [Federal](https://rxtribune.com/topics/federal): Congress, DEA, DOJ and other federal action that reaches pharmacies and telehealth prescribing.
 - [FDA](https://rxtribune.com/topics/fda): FDA actions that affect compounding pharmacies: warning letters, rules, guidance and enforcement.
-- [Inspections](https://rxtribune.com/topics/inspections): Inspection findings and practical tips: Form 483 observations, recalls and cleanroom lessons for 503A pharmacies.
 - [Courts](https://rxtribune.com/topics/courts): Lawsuits and rulings that shape compounding pharmacy: drugmaker suits, class actions and appeals.
 
 ## Latest stories
 
+- [Cardboard in a stopper rib isn’t minor. FDA says grade it by risk.](https://rxtribune.com/news/inspection-tip-57-cardboard-in-stopper-ribs) (2026-12-13): Inspection tip No. 57. An FDA warning letter to a 503B outsourcing facility faults a defect list that ranked foreign material between syringe stopper ribs as a minor defect.
+- [Tape in the hood is a surface. FDA found it sticky side up.](https://rxtribune.com/news/inspection-tip-56-tape-in-the-hood) (2026-12-13): Inspection tip No. 56. An FDA Form 483 for an Arizona pharmacy lists exposed adhesive tape under an ISO 5 hood, within six inches of a technician filling semaglutide.
 - [ABC News tested 22 peptide vials it bought online. Fourteen failed.](https://rxtribune.com/news/abc-peptide-vials-test) (2026-12-11): An ABC News investigation found contamination, wrong contents and dosing failures in research-grade peptides sold online. None of them fall inside HHS’s 503A peptide policy.
 - [Four of FDA’s new GLP-1 letters cite retatrutide. FDA says it fails 503A and 503B.](https://rxtribune.com/news/retatrutide-warning-letters-503a) (2026-12-10): Among the 28 warning letters dated Nov. 24, four tell telehealth sellers their compounded retatrutide is an unapproved new drug, and walk through why no compounding route covers it.
 - [FDA sent a new batch of GLP-1 warning letters. Each asks who really compounds the drug.](https://rxtribune.com/news/telehealth-glp1-letters-who-compounds) (2026-12-09): Warning letters dated Nov. 24 and posted Dec. 8 tell telehealth sellers of compounded semaglutide and tirzepatide that their labels and “FDA-registered” claims mislead, and ask them to name the pharmacies that make their drugs.
@@ -44,8 +46,6 @@ RXTribune is a news site about U.S. compounding pharmacy. Every story lists the 
 - [Olympia says its 503A will compound BPC-157. HHS’s policy names no outsourcing facilities.](https://rxtribune.com/news/olympia-503a-bpc157-no-503b) (2026-11-13): A compounder that runs both a 503A pharmacy and a 503B outsourcing facility says only the pharmacy will compound peptides under HHS’s interim policy. The policy text explains why.
 - [Comments on HHS’s peptide policy close Nov. 13. The AMA wants policies like it rescinded.](https://rxtribune.com/news/peptide-comments-close-ama-rescind) (2026-11-12): The comment period on HHS’s draft enforcement discretion policy for six peptides ends Friday at 11:59 p.m. Eastern. Days earlier, the AMA adopted a policy calling for rescission of policies like it and pledging to work with state boards on enforcement against compounding pharmacies.
 - [FDA warned three Chinese API firms tied to U.S. compounding. All three were registered.](https://rxtribune.com/news/fda-warns-three-chinese-api-firms-compounding) (2026-11-11): Warning letters posted Nov. 10 describe one firm that told FDA its production had moved to a subsidiary and two that refused to hand over records. All three were registered with FDA, one of 503A’s conditions for bulk drug substances.
-- [FDA is requiring an eye warning on every approved GLP-1. It says nothing about compounded ones.](https://rxtribune.com/news/fda-glp1-eye-warning-compounded) (2026-11-10): A Nov. 9 FDA drug safety communication orders a class-wide warning about NAION, a rare cause of sudden vision loss in one eye. It covers approved products and does not mention compounded semaglutide or tirzepatide.
-- [APC says two boards are applying federal standards their states never adopted. Virginia and North Carolina.](https://rxtribune.com/news/apc-letters-virginia-north-carolina-boards) (2026-11-10): The Alliance for Pharmacy Compounding has written to both boards of pharmacy. It says language from a September 2026 FDA warning letter and FDA’s “essentially a copy” standard are being treated as state law.
 
 ## More
 
