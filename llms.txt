@@ -6,16 +6,18 @@ RXTribune is a news site about U.S. compounding pharmacy. Every story lists the 
 
 ## Sections
 
+- [Federal](https://rxtribune.com/topics/federal): Congress, DEA, DOJ and other federal action that reaches pharmacies and telehealth prescribing.
+- [Inspections](https://rxtribune.com/topics/inspections): Inspection findings and practical tips: Form 483 observations, recalls and cleanroom lessons for 503A pharmacies.
 - [GLP-1s](https://rxtribune.com/topics/glp1): Compounded GLP-1 news: semaglutide, tirzepatide and retatrutide enforcement, marketing claims and state action.
 - [Courts](https://rxtribune.com/topics/courts): Lawsuits and rulings that shape compounding pharmacy: drugmaker suits, class actions and appeals.
-- [Inspections](https://rxtribune.com/topics/inspections): Inspection findings and practical tips: Form 483 observations, recalls and cleanroom lessons for 503A pharmacies.
 - [States](https://rxtribune.com/topics/states): State boards of pharmacy and state law: new rules, licenses and enforcement for compounders.
 - [Peptides](https://rxtribune.com/topics/peptides): Peptide compounding news: the HHS peptide policy, the 503A bulks list and what pharmacies can and cannot compound.
 - [FDA](https://rxtribune.com/topics/fda): FDA actions that affect compounding pharmacies: warning letters, rules, guidance and enforcement.
-- [Federal](https://rxtribune.com/topics/federal): Congress, DEA, DOJ and other federal action that reaches pharmacies and telehealth prescribing.
 
 ## Latest stories
 
+- [Congress passed the health bill. Read the parts on capsule machines and xylazine.](https://rxtribune.com/news/senate-passes-health-bill-capsule-machines-xylazine) (2026-12-20): The package is known for PBM reform. Two sections near the end would change controlled substance rules for equipment and an animal drug that some compounders handle.
+- [The label says it deactivates. Did anyone test it on your counter?](https://rxtribune.com/news/inspection-tip-64-test-the-deactivating-agent) (2026-12-20): Inspection tip No. 64. An FDA Form 483 for a Washington state pharmacy says it relies on the maker’s claims for the agent it uses on beta-lactam residue.
 - [Cagrilintide is now in an approved drug. FDA’s “cannot be used” line no longer names it.](https://rxtribune.com/news/cagrilintide-fda-page-edit-glemway) (2026-12-19): Glemway’s approval answers one 503A question about cagrilintide. FDA changed its website and said nothing about why. The other conditions have not moved.
 - [Marketers were paid to find the patients, the U.S. says. Seven pharmacies settled.](https://rxtribune.com/news/florida-pharmacies-cream-kickback-settlement) (2026-12-19): An $11.3 million settlement over topical creams began with a pharmacy technician. The allegations turn on who found the patient and who started the prescription.
 - [The sterilization cycle ran. No biological indicator checked that it worked.](https://rxtribune.com/news/inspection-tip-63-biological-indicators) (2026-12-19): Inspection tip No. 63. An FDA Form 483 for a Texas compounding pharmacy says no biological indicator was used to verify its sterilization cycle.
@@ -44,8 +46,6 @@ RXTribune is a news site about U.S. compounding pharmacy. Every story lists the 
 - [SkinnyRx dropped every claim Lilly challenged. Including that its pills beat the shot.](https://rxtribune.com/news/skinnyrx-drops-compounded-tirzepatide-claims) (2026-12-01): A telehealth platform permanently discontinued its advertising claims for compounded injectable and oral tirzepatide after Eli Lilly took them to the National Advertising Division. The part that reaches 503A pharmacies sits in an FDA letter from February.
 - [FDA’s agenda said November for two compounding rules. November ends today.](https://rxtribune.com/news/fda-compounding-rules-november-agenda) (2026-11-30): The federal regulatory agenda set this month for a final 503A bulks list rule and a proposed rule on interstate shipping and the 5 percent limit. Neither has appeared.
 - [Alabama’s pharmacy board put FDA’s GLP-1 concerns in writing. Vitamins don’t make it different.](https://rxtribune.com/news/alabama-board-glp1-copy-advisory) (2026-11-29): A short compliance advisory from the Alabama State Board of Pharmacy lists the practices it says recent FDA enforcement has flagged, and five things any 503A pharmacy compounding semaglutide or tirzepatide should weigh.
-- [The temporary telehealth rule for controlled drugs ends Dec. 31. Its replacement is still at OMB.](https://rxtribune.com/news/dea-telemedicine-rule-still-at-omb) (2026-11-28): With about five weeks left, DEA has published neither a fifth extension nor its permanent special registration rule. The 2025 proposal would have given pharmacies new verification and reporting work.
-- [FDA extended comments on its animal compounding draft to Feb. 25. The draft is about 503Bs. Pharmacies stay under GFI #256.](https://rxtribune.com/news/animal-compounding-256b-comment-period-extended) (2026-11-27): Comments on draft GFI #256B were due Nov. 27. FDA moved the deadline to Feb. 25, 2027. State-licensed pharmacies are outside the draft.
 
 ## More
 
