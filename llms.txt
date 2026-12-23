@@ -6,16 +6,19 @@ RXTribune is a news site about U.S. compounding pharmacy. Every story lists the 
 
 ## Sections
 
-- [Federal](https://rxtribune.com/topics/federal): Congress, DEA, DOJ and other federal action that reaches pharmacies and telehealth prescribing.
+- [States](https://rxtribune.com/topics/states): State boards of pharmacy and state law: new rules, licenses and enforcement for compounders.
 - [Inspections](https://rxtribune.com/topics/inspections): Inspection findings and practical tips: Form 483 observations, recalls and cleanroom lessons for 503A pharmacies.
+- [Federal](https://rxtribune.com/topics/federal): Congress, DEA, DOJ and other federal action that reaches pharmacies and telehealth prescribing.
 - [GLP-1s](https://rxtribune.com/topics/glp1): Compounded GLP-1 news: semaglutide, tirzepatide and retatrutide enforcement, marketing claims and state action.
 - [Courts](https://rxtribune.com/topics/courts): Lawsuits and rulings that shape compounding pharmacy: drugmaker suits, class actions and appeals.
-- [States](https://rxtribune.com/topics/states): State boards of pharmacy and state law: new rules, licenses and enforcement for compounders.
 - [Peptides](https://rxtribune.com/topics/peptides): Peptide compounding news: the HHS peptide policy, the 503A bulks list and what pharmacies can and cannot compound.
 - [FDA](https://rxtribune.com/topics/fda): FDA actions that affect compounding pharmacies: warning letters, rules, guidance and enforcement.
 
 ## Latest stories
 
+- [Washington adopted the HHS peptide policy. Alabama says it isn’t compliant.](https://rxtribune.com/news/washington-adopts-hhs-peptide-policy-alabama-says-no) (2026-12-22): The Alliance for Pharmacy Compounding reports that Washington’s pharmacy commission adopted the federal policy on six compounded peptides, and that Alabama says compounding them doesn’t meet its current requirements.
+- [Review the plate, not just the form. A 483 cites no process to review the original EM data.](https://rxtribune.com/news/inspection-tip-66-review-the-plate) (2026-12-22): Inspection tip No. 66. An FDA Form 483 for a Florida outsourcing facility says its quality unit reviews a form of plate readings and has no process to check the plates behind it.
+- [Your media fill passed. Check what the broth was made for.](https://rxtribune.com/news/inspection-tip-65-media-fill-broth) (2026-12-21): Inspection tip No. 65. An FDA Form 483 for a Utah pharmacy says the medium used in its media fills is intended for enriching a type of E. coli in foods.
 - [Congress passed the health bill. Read the parts on capsule machines and xylazine.](https://rxtribune.com/news/senate-passes-health-bill-capsule-machines-xylazine) (2026-12-20): The package is known for PBM reform. Two sections near the end would change controlled substance rules for equipment and an animal drug that some compounders handle.
 - [The label says it deactivates. Did anyone test it on your counter?](https://rxtribune.com/news/inspection-tip-64-test-the-deactivating-agent) (2026-12-20): Inspection tip No. 64. An FDA Form 483 for a Washington state pharmacy says it relies on the maker’s claims for the agent it uses on beta-lactam residue.
 - [Cagrilintide is now in an approved drug. FDA’s “cannot be used” line no longer names it.](https://rxtribune.com/news/cagrilintide-fda-page-edit-glemway) (2026-12-19): Glemway’s approval answers one 503A question about cagrilintide. FDA changed its website and said nothing about why. The other conditions have not moved.
@@ -43,9 +46,6 @@ RXTribune is a news site about U.S. compounding pharmacy. Every story lists the 
 - [The peptide comments are public. State boards and 503Bs filed.](https://rxtribune.com/news/peptide-comments-boards-503b) (2026-12-04): The public docket for HHS’s draft peptide policy now shows letters from NABP, three state boards of pharmacy and the trade group for outsourcing facilities. The 503B group wants in. One board called the policy too vague.
 - [DEA made telemedicine prescribing permanent. Pharmacies start reporting in 2028.](https://rxtribune.com/news/dea-telemedicine-special-registration-final-rule) (2026-12-02): DEA has finalized its special registration rule for prescribing controlled substances by telemedicine. Most of it is about prescribers. The part for pharmacies is a monthly report and a new prescription format, both starting Jan. 1, 2028.
 - [FDA says an API maker tested for endotoxin only on request. The API was meant for sterile compounding.](https://rxtribune.com/news/fda-warns-api-makers-selling-to-compounders) (2026-12-02): FDA has posted warning letters to two foreign makers of active ingredients sold for pharmacy compounding, one in China and one in India. Both letters came from records reviews, not inspections.
-- [SkinnyRx dropped every claim Lilly challenged. Including that its pills beat the shot.](https://rxtribune.com/news/skinnyrx-drops-compounded-tirzepatide-claims) (2026-12-01): A telehealth platform permanently discontinued its advertising claims for compounded injectable and oral tirzepatide after Eli Lilly took them to the National Advertising Division. The part that reaches 503A pharmacies sits in an FDA letter from February.
-- [FDA’s agenda said November for two compounding rules. November ends today.](https://rxtribune.com/news/fda-compounding-rules-november-agenda) (2026-11-30): The federal regulatory agenda set this month for a final 503A bulks list rule and a proposed rule on interstate shipping and the 5 percent limit. Neither has appeared.
-- [Alabama’s pharmacy board put FDA’s GLP-1 concerns in writing. Vitamins don’t make it different.](https://rxtribune.com/news/alabama-board-glp1-copy-advisory) (2026-11-29): A short compliance advisory from the Alabama State Board of Pharmacy lists the practices it says recent FDA enforcement has flagged, and five things any 503A pharmacy compounding semaglutide or tirzepatide should weigh.
 
 ## More
 
